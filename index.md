@@ -56,6 +56,14 @@ The median age at first marriage rose over the study period. The share of first 
 
 ![Long-term trends in Hong Kong housing prices and first-marriage patterns](https://raw.githubusercontent.com/n4694744-debug/semester-project/main/outputs_v2/figures/01_long_term_trends.png)
 
+### Limitation
+
+The analysis uses annual aggregate data and a territory-wide housing price index. The index does not capture the housing costs faced by individual households, so the results cannot establish whether housing price changes caused changes in first-marriage timing.
+
+### Project Status
+
+Completed.
+
 ### My Contribution
 
 I drafted the proposal’s research question, objectives, and success criteria, tracked team milestones and risks, and co-presented our methods, interpretation, and next steps at the progress presentation. I helped prepare, merge, and visualize the first-marriage data, checked that the datasets were aligned by year, and verified that the Jupyter Notebook ran successfully.
