@@ -39,3 +39,31 @@ Completed
 ### Project Repository
 
 [View Project Repository](https://github.com/n4694744-debug/data-science-project)
+
+## Semester Project — Hong Kong Housing Price Changes and First-Marriage Patterns
+
+**CISC7204 · Team 03 · 1997–2025**
+
+### Research Question
+
+How did first-marriage patterns in Hong Kong change between 1997 and 2025, and how were annual housing price changes associated with those patterns?
+
+### Methods and Findings
+
+Our team used Python and Jupyter Notebook to visualize long-term trends, estimate same-year and one-year-lagged associations, and check how the results changed across study windows.
+
+The median age at first marriage rose over the study period. The share of first marriages among people aged 25–29 fell, while the share among those aged 30–34 rose. The estimated short-run associations with housing price changes varied by gender, timing, and study window. After adjustment for multiple comparisons, all four main regression results had p-values above 0.05.
+
+![Long-term trends in Hong Kong housing prices and first-marriage patterns](https://raw.githubusercontent.com/n4694744-debug/semester-project/main/outputs_v2/figures/01_long_term_trends.png)
+
+### My Contribution
+
+[Replace this line with one or two sentences describing what you personally did and which part of the project you helped produce.]
+
+### Project Links
+
+- [Project repository, data, and reproduction instructions](https://github.com/n4694744-debug/semester-project)
+- [Executed Jupyter Notebook](https://github.com/n4694744-debug/semester-project/blob/main/Housing_Marriage_Analysis.ipynb)
+- [Original Team 03 repository](https://github.com/bccyclwy/CISC7204-Team03-Housing-and-First-Marriage)
+
+---
