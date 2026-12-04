@@ -58,7 +58,9 @@ The median age at first marriage rose over the study period. The share of first 
 
 ### My Contribution
 
-[Replace this line with one or two sentences describing what you personally did and which part of the project you helped produce.]
+I drafted the proposal’s research question, objectives, and success criteria, tracked team milestones and risks, and co-presented our methods, interpretation, and next steps at the progress presentation. I helped prepare, merge, and visualize the first-marriage data, checked that the datasets were aligned by year, and verified that the Jupyter Notebook ran successfully.
+
+For Figure 3, I used official counts from Hong Kong’s Census and Statistics Department to calculate the share of male first marriages involving men aged 30–34. The share rose from 29.40% in 1997 to 37.38% in 2025, an increase of 7.98 percentage points. I checked both values against the project’s output table.
 
 ### Project Links
 
